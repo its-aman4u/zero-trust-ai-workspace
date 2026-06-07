@@ -1,0 +1,15 @@
+# AI Agent Contexts & Memories
+.agent/
+.cursor/
+*.jsonl
+*.sqlite
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Output artifacts
+*.pdf
+*.docx
